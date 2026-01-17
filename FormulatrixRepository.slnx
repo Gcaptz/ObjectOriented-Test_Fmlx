@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CoreRepository.Tests/CoreRepository.Tests.csproj" />
+  <Project Path="CoreRepository/CoreRepository.csproj" />
+</Solution>
