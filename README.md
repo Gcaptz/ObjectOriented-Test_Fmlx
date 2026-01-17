@@ -101,11 +101,27 @@ The solution includes a comprehensive Unit Test suite (`CoreRepository.Tests`) u
 | **Concurrency** | **Stress Test:** Simulates 1,000 threads registering items simultaneously to prove thread safety. |
 | **Initialization** | Verifies the repository cannot be used before `Initialize()` is called. |
 
-### How to Run Tests
+---
 
-```bash
-dotnet test
-```
+## 🛠️ Installation & Execution
+
+Since this project uses **.NET 10**, please ensure you have the appropriate SDK installed.
+
+1.  **Clone the Repository**
+    ```bash
+    git clone https://github.com/Gcaptz/ObjectOriented-Test_Fmlx.git
+    cd ObjectOriented-Test_Fmlx
+    ```
+
+2.  **Restore Dependencies**
+    ```bash
+    dotnet restore
+    ```
+
+3.  **Test the API**
+    ```bash
+    dotnet test
+    ```
 
 ---
 
