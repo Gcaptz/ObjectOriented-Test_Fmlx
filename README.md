@@ -1,15 +1,13 @@
 <div align="center">
 
-  <img src="https://fmlx.b-cdn.net/wp-content/uploads/2017/11/formulatrix-logo-grey-orange-upper-6.png" width="300" alt="Formulatrix Logo" />
-  
-  <br/><br/>
+  <img src="https://fmlx.b-cdn.net/wp-content/uploads/2017/11/formulatrix-logo-grey-orange-upper-6.png" width="250" alt="Formulatrix Logo" />
 
-  <h1>Object-Oriented Repository Manager</h1>
-  <h3>Backend Engineering Assessment</h3>
+  <h1>Formulatrix Engineering Talent Day</h1>
+  <h3>Homework Test 2 - Object-Oriented Test</h3>
 
   <p>
     <b>Role:</b> Software Engineer - Backend<br>
-    <b>Candidate:</b> [NAMA LENGKAP ANDA]
+    <b>Candidate:</b> Azka Rabbani Minanda
   </p>
 
   <p>
@@ -33,6 +31,37 @@ This project implements a **Thread-Safe In-Memory Repository Manager** designed 
     * **Open/Closed:** New content types (e.g., YAML) can be added via `IContentValidator` without modifying the core logic.
     * **Interface Segregation:** Separated `IRepositoryStore` (Storage Logic) from `RepositoryManager` (Business Logic).
 * **Robust Validation:** Implements strict content validation using native parsers (`JsonDocument`, `XDocument`).
+
+---
+
+## 📂 Project Structure
+
+Below is the directory layout of the solution, explaining the purpose of each root component:
+
+```text
+ObjectOriented_Test/
+├── CoreRepository/                  # [MAIN] The Class Library project (.dll)
+│   ├── Enums/                       # ItemType definitions
+│   ├── Implementation/              # Concrete classes (Validator, Store)
+│   ├── Interfaces/                  # Abstractions (IContentValidator, IRepositoryStore)
+│   └── RepositoryManager.cs         # Main Public API implementation
+│
+├── CoreRepository.Tests/            # [TEST] The xUnit Test project
+│   └── RepositoryManagerTests.cs    # Unit & Concurrency tests
+│
+├── FormulatrixRepository.sln        # The Solution file (Entry point for Visual Studio)
+├── .gitignore                       # Git configuration to exclude build artifacts
+└── README.md                        # Project documentation
+```
+---
+
+### 📄 Root Files Description
+
+-   **`FormulatrixRepository.sln`**: The master solution file. Open this file in Visual Studio or VS Code to load both the source code and the test project simultaneously.
+
+-   **`CoreRepository/`**: Contains the production-ready source code. This is compiled into a Class Library (`.dll`) as required by the assessment.
+
+-   **`CoreRepository.Tests/`**: Contains the verification logic. It references `CoreRepository` to run functional and concurrency stress tests.
 
 ---
 
@@ -77,17 +106,6 @@ The solution includes a comprehensive Unit Test suite (`CoreRepository.Tests`) u
 ```bash
 dotnet test
 ```
-
----
-
-🚀 Technology Stack
--------------------
-
--   **.NET 10** (Preview)
-
--   **C# 14**
-
--   **xUnit** (Testing Framework)
 
 ---
 
